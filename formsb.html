@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h2 style="text-decoration: underline; text-align: center;">STUDENT REGISTRATION FORM</h2>
+    <form>
+        <fieldset>
+            <legend>Personal informarion</legend>
+    <label for="fname">Full name</label><br>
+    <input type="text" id="fname" required placeholder="Enter your legal name"><br><br>
+    <label for="femail">Email</label><br>
+    <input type="email" id="femail" required placeholder="Enter your email address"><br><br>
+    <label for="fphonenumber">Phone number</label><br>
+    <input type="tel" id="fphonenumber" required placeholder="+254"><br><br>
+    <label for="fdate">Date Of Birth</label><br>
+    <input type="date" id="fdate" required><br><br>
+    <!-- Gender -->
+    <label>Gender</label><br>
+    <label for="fmale">Male</label>
+    <input type="radio" id="fmale" name="gender"><br>
+    <label for="ffemale">Female</label>
+    <input type="radio" id="ffemale" name="gender"><br>
+        </fieldset>
+
+        <fieldset>
+            <legend>Academic informarion</legend>
+    <label for="fcourse">course</label>
+    <select id="fcourse">
+        <option value="Fulstack">Fullstack</option>
+        <option value="Cyber security">Cyber security</option>
+        <option value="Data science">Data science</option>
+        <option value="Artificial Intelligence">Artificial Intelligence</option>
+    </select><br><br>
+    <label for="ffile">Upload file</label><br>
+    <input type="file" id="ffile" accept="images/*"><br><br>
+    <label for="fcheckbox">Accept terms and conditions</label><br>
+    <input type="checkbox" id="fcheckbox" required><br><br>
+    </fieldset>
+
+    <button type="reset">Clear form</button>
+    <button type="submit">REGISTER</button>
+    </form>
+</body>
+</html>

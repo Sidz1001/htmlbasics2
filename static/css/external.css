@@ -1,0 +1,26 @@
+body{
+    background-color: bisque;
+}
+
+table{
+    margin: auto;
+    border: solid red 2px;
+    width: 90%;
+    border-spacing: 10px;
+    border-radius: 10px;
+    overflow: hidden;
+    text-align: center;
+    font-family: 'Times New Roman', Times, serif;
+}
+
+h2{
+    color: green;
+    text-align: center;
+    text-decoration: underline;
+}
+
+th,td{
+    border: solid red 2px;
+    padding: 5px;
+    border-radius: 10px;
+}
